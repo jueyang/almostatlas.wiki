@@ -1,5 +1,3 @@
-# CSS
-
 ### Content type
 
 Content is either `poem` or `prose`. The main difference is text wrapping. Both content preserves white space.
