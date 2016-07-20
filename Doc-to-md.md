@@ -1,4 +1,4 @@
-Ah, the human language. Here is the current style guide for converting docx to md. Since poems often have irregular spacing, they might need a lot of manual adjustments as markdown files.
+Ah, the human language. Here is the current style guide for converting docx to md. These are but the general rules. Since poems often have irregular spacing, they might need a lot of manual adjustments as markdown files.
 
 ## File names
 
