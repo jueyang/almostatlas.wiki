@@ -4,7 +4,7 @@
 
 It's best to manage all software installation through `homebrew`, a package manager for Mac.
 
-To do this, copy this command to your terminal and hit enter. (Enter means to execute the command.)
+To do this, copy the whole command to your terminal and hit enter. (Enter means to execute the command.)
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
