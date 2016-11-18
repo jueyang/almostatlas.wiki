@@ -13,7 +13,11 @@ Current Structure:
 - plugin
 - test
 - text-source        Markdown version of the proses and poems.
+- Gruntfile
+- package.json
 - ...
 ```
+
+## 
 
 
