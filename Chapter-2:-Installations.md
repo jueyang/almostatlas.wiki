@@ -1,6 +1,4 @@
-# Installation
-
-## Homebrew
+## Install homebrew
 
 It's best to manage all software installation through `homebrew`, a package manager for Mac.
 
@@ -12,7 +10,7 @@ Any time a password is asked, it's the login password you use for your computer.
 
 If you are asked to install `xcode`, say `yes`. Follow the prompts.
 
-## Git
+## Install git
 
 Once you finish install `homebrew`, run in terminal:
 
@@ -24,3 +22,6 @@ This gives you the tools for managing files to/from GitHub, among other things.
 
 `git clone https://github.com/jueyang/almostatlas.git`
 
+## Install dependencies for this repo
+
+`npm install`
