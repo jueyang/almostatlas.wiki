@@ -20,5 +20,7 @@ Once you finish install `homebrew`, run in terminal:
 
 This gives you the tools for managing files to/from GitHub, among other things.
 
+## After that, clone this repo!
 
+`git clone https://github.com/jueyang/almostatlas.git`
 
